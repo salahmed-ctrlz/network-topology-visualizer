@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "192.168.1.1",
+      "ip": "192.168.1.1",
+      "name": "CoreRouter",
+      "desc": "Cisco ISR 4321",
+      "interfaces": [
+        {
+          "name": "Gig0/0"
+        }
+      ]
+    },
+    {
+      "id": "192.168.1.2",
+      "ip": "192.168.1.2",
+      "name": "Switch1",
+      "desc": "Cisco Catalyst 3560",
+      "interfaces": [
+        {
+          "name": "Gi1/0/1"
+        }
+      ]
+    },
+    {
+      "id": "192.168.1.10",
+      "ip": "192.168.1.10",
+      "name": "Host-ALGO",
+      "desc": "Ubuntu Server",
+      "interfaces": [
+        {
+          "name": "eth0"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "192.168.1.1",
+      "target": "192.168.1.2",
+      "type": "ethernet"
+    },
+    {
+      "source": "192.168.1.2",
+      "target": "192.168.1.10",
+      "type": "ethernet"
+    }
+  ],
+  "generated": 0
+}

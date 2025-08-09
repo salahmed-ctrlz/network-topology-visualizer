@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Network Topology Visualizer</title>
+  <script src="https://unpkg.com/cytoscape@3.22.1/dist/cytoscape.min.js"></script>
+  <style>
+    body, html { height: 100%; margin: 0; font-family: Arial; }
+    #cy { width: 100%; height: 85vh; display:block; }
+    header { height: 15vh; padding: 10px; box-sizing: border-box; }
+    .controls { display:flex; gap:10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="controls">
+      <button id="load-sample">Load sample topology</button>
+      <button id="discover">Discover (local)</button>
+      <input id="target" placeholder="192.168.1.0/24" />
+      <button id="export-json">Export JSON</button>
+      <button id="export-pt">Export PacketTracer pkg</button>
+      <input id="search" placeholder="search node" />
+    </div>
+  </header>
+  <div id="cy"></div>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
